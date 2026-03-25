@@ -1,0 +1,53 @@
+# Task: Burrito Blitz Game Implementation
+
+## Plan
+- [x] Step 1: Initialize Project & Setup Store
+  - [x] Create Zustand store for game state (coins, kill count, equipped tier, unlocked tiers, enemy HP, max HP)
+  - [x] Implement local storage persistence
+- [x] Step 2: Create React UI Components
+  - [x] Main Menu Page
+  - [x] Currency & Upgrade Panel (Top/Side HUD)
+  - [x] Health Bar
+  - [x] Victory/Defeat Overlay
+- [x] Step 3: Implement Phaser Game Engine
+  - [x] Setup Phaser wrapper component
+  - [x] Create Main Game Scene
+    - [x] Render background
+    - [x] Render stylized enemy (donkey body + caricature head)
+    - [x] Handle pointerdown to throw burritos
+    - [x] Animate projectile & hit effect (shake/flash)
+    - [x] Deal damage based on equipped tier
+    - [x] Enemy defeat & respawn scaling
+- [x] Step 4: Polish & Integration
+  - [x] Connect React UI with Phaser Scene
+  - [x] Apply aesthetic template & styling
+  - [x] Add audio effects (Tone.js)
+  - [x] Lint & Verify
+- [x] Step 5: Implement Aiming & Timing Mechanics
+  - [x] Add horizontal enemy movement (left-right)
+  - [x] Implement click-to-aim throwing (burrito flies to pointer position)
+  - [x] Add travel time based on distance
+  - [x] Add hit detection on arrival (miss if not overlapping donkey)
+  - [x] Scale projectile down to simulate depth/realism
+  - [x] Display "MISS!" indicator for failed throws
+  - [x] Fix donkey rotation bug (reset angle to 0 on respawn)
+  - [x] Increase enemy speed with each kill for progressive difficulty
+- [x] Step 6: Visual & Mechanic Enhancements
+  - [x] Redraw donkey to look more like a donkey
+  - [x] Add jet-powered surfboard underneath donkey's feet
+  - [x] Change movement pattern to random 2D flying
+  - [x] Make upgrade list scrollable
+  - [x] Introduce max throws per level mechanic (Ammo constraint)
+  - [x] Create Defeat Overlay & Retry system if ammo runs out
+- [x] Step 7: Final Polish
+  - [x] Increase base starting throws to 40 and scale up to 80
+  - [x] Refund throw when a player misses so ammo isn't deleted on miss
+  - [x] Apply dynamic enemy names for each level based on provided list
+  - [x] Update health bar and screens to show current enemy name
+
+## Notes
+- Tiers: Classic (5 dmg, 700px/s), Spicy (12 dmg, 850px/s, 100c), Mega (25 dmg, 1000px/s, 300c), Galaxy (50 dmg, 1300px/s, 700c)
+- HP Scaling: 100 + (kill count * 50)
+- Coin Reward: 50 + (kill count * 10), cap at 200
+- Max Throws constraint added to increase challenge linearly
+- All tasks completed successfully!
